@@ -6,10 +6,10 @@ Aquí se guarda todo el material del proyecto: el sitio web, los informes y los 
 
 ## Sitio web
 
-Sitio de una sola página sobre la emigración cubana en 2025 (la geografía del éxodo), hecho solo con HTML, CSS y JavaScript puro.
+Sitio de una sola página sobre la emigración cubana en 2025 (la geografía del éxodo), con un estilo oscuro y periodístico. Hecho solo con HTML, CSS y JavaScript puro.
 
 - `index.html` — estructura del sitio
-- `css/styles.css` — estilos
+- `css/styles.css` — estilos (fondo oscuro, tipografía periodística)
 - `js/grafico.js` — gráfico de barras horizontales con Chart.js
 
 Publicado con GitHub Pages en:

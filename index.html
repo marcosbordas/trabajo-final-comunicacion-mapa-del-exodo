@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>El mapa del éxodo</title>
 
-  <!-- Google Fonts: Poppins (títulos) e Inter (textos) -->
+  <!-- Google Fonts: Playfair Display (títulos) y Roboto (textos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/styles.css">
 
@@ -26,51 +26,81 @@
 </head>
 <body>
   <header class="hero">
-    <div class="hero-content">
+    <div class="hero-inner">
+      <p class="kicker">Investigación · Demografía cubana</p>
       <h1>El mapa del éxodo</h1>
-      <p class="subtitle">245.264 personas dejaron Cuba en 2025. ¿De dónde salieron?</p>
-      <a href="#dato" class="btn btn-primary">Explorar los datos</a>
+      <p class="subtitle">245.264 personas dejaron Cuba en 2025. El impacto no es igual en todo el país.</p>
     </div>
   </header>
 
   <main>
-    <section id="dato" class="card section-dato">
-      <div class="dato-grid">
-        <div class="dato-chart">
-          <h2>Provincias con mayor pérdida neta por migración</h2>
-          <div class="chart-wrapper">
-            <canvas id="graficoProvincias"></canvas>
-          </div>
-          <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025.</p>
-        </div>
+    <section id="datos" class="stats">
+      <article class="stat-card">
+        <p class="stat-label">Saldo total</p>
+        <p class="stat-number">-245.264</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-label">Mayor pérdida</p>
+        <p class="stat-number">La Habana</p>
+        <p class="stat-detail">(-57.433)</p>
+      </article>
+      <article class="stat-card">
+        <p class="stat-label">Tasa nacional</p>
+        <p class="stat-number">-25,6</p>
+        <p class="stat-detail">por cada 1.000 hab.</p>
+      </article>
+    </section>
 
-        <aside class="dato-contexto">
-          <h3>El dato</h3>
-          <p>La migración es el principal factor de reducción de la población cubana. La Habana concentra casi un tercio del saldo migratorio externo del país. No todas las provincias pierden igual.</p>
-          <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025.</p>
-        </aside>
+    <section id="grafico" class="panel chart-section">
+      <div class="chart-layout">
+        <div class="chart-box">
+          <canvas id="graficoProvincias"></canvas>
+        </div>
+        <div class="chart-context">
+          <h2>La geografía de la pérdida</h2>
+          <p>El éxodo no es un fenómeno homogéneo. Las provincias occidentales y orientales concentran la mayor fuga de talento y fuerza laboral, dejando un vacío demográfico.</p>
+          <p class="source-small">Fuente: ONEI, Indicadores Demográficos de Cuba 2025.</p>
+        </div>
       </div>
     </section>
 
-    <section id="pregunta" class="section-pregunta">
-      <h2>La pregunta</h2>
-      <p class="big-question">¿Qué pasa con los territorios que pierden población en edad laboral y reproductiva?</p>
+    <section id="pregunta" class="question">
+      <p class="question-text">¿Qué pasa con los territorios que pierden población en edad laboral y reproductiva?</p>
     </section>
 
-    <section id="explorar" class="card section-explorar">
-      <h2>Los números no lo cuentan todo.</h2>
-      <p class="intro">El dato es solo el principio. Explora las otras dos piezas de este proyecto para entender la historia completa.</p>
+    <section id="efecto" class="panel domino">
+      <h2>El efecto dominó</h2>
+      <ol class="domino-list">
+        <li>
+          <span class="step">01</span>
+          <div>
+            <h3>Menos jóvenes</h3>
+            <p>La emigración se lleva sobre todo a la población en edad laboral y reproductiva.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step">02</span>
+          <div>
+            <h3>Menos nacimientos</h3>
+            <p>Con menos personas en edad de tener hijos, la natalidad cae todavía más.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step">03</span>
+          <div>
+            <h3>Más envejecimiento</h3>
+            <p>Una población más vieja y con menos fuerza de trabajo sostiene cada vez a más dependientes.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-      <div class="piezas-grid">
-        <article class="pieza">
-          <p>Detrás de estas cifras hay historias humanas. Mira el reel en Instagram.</p>
-          <a href="#" class="btn btn-secondary">Mira el reel</a>
-        </article>
-
-        <article class="pieza">
-          <p>Lleva el dato contigo. Descarga el afiche para compartir.</p>
-          <a href="#" class="btn btn-secondary">Descarga el afiche</a>
-        </article>
+    <section id="transmedia" class="transmedia">
+      <h2>Explora el resto del mundo</h2>
+      <p>El dato es solo el principio. Estas son las otras piezas del proyecto.</p>
+      <div class="transmedia-buttons">
+        <a href="#" class="btn btn-primary">Mira el Reel</a>
+        <a href="#" class="btn btn-outline">Descarga el Afiche</a>
       </div>
     </section>
   </main>

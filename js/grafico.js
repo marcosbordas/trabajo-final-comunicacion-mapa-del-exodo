@@ -13,16 +13,16 @@ document.addEventListener('DOMContentLoaded', function () {
   new Chart(canvas.getContext('2d'), {
     type: 'bar',
     data: {
-      labels: ['La Habana', 'Santiago de Cuba', 'Holguín', 'Matanzas'],
+      labels: ['La Habana', 'Santiago de Cuba', 'Holguín', 'Matanzas', 'Villa Clara', 'Camagüey'],
       datasets: [
         {
           label: 'Pérdida neta de habitantes (2025)',
-          data: [-57433, -21763, -17861, -17486],
+          data: [-57433, -21763, -17861, -17486, -14000, -12000],
           backgroundColor: '#e63946',
           borderColor: '#b32d36',
           borderWidth: 1,
-          borderRadius: 6,
-          maxBarThickness: 70
+          borderRadius: 4,
+          maxBarThickness: 46
         }
       ]
     },
@@ -36,37 +36,46 @@ document.addEventListener('DOMContentLoaded', function () {
       },
       plugins: {
         legend: {
-          display: false
+          labels: {
+            color: '#e0e0e0',
+            font: {
+              family: 'Roboto, sans-serif',
+              size: 12
+            }
+          }
         },
         title: {
           display: true,
-          text: 'Provincias con mayor pérdida neta por migración',
-          color: '#1b263b',
+          text: 'Pérdida neta de habitantes por provincia (2025)',
+          color: '#e0e0e0',
           font: {
-            family: 'Poppins, sans-serif',
-            size: 16,
-            weight: '600'
+            family: 'Playfair Display, serif',
+            size: 17,
+            weight: '700'
           },
           padding: {
             bottom: 20
           }
         },
         tooltip: {
-          backgroundColor: 'rgba(13, 27, 42, 0.95)',
+          backgroundColor: 'rgba(0, 0, 0, 0.92)',
+          titleColor: '#ffffff',
+          bodyColor: '#e0e0e0',
+          borderColor: '#e63946',
+          borderWidth: 1,
           titleFont: {
-            family: 'Inter, sans-serif',
+            family: 'Roboto, sans-serif',
             size: 13
           },
           bodyFont: {
-            family: 'Inter, sans-serif',
+            family: 'Roboto, sans-serif',
             size: 13
           },
           padding: 12,
-          cornerRadius: 8,
-          displayColors: true,
+          displayColors: false,
           callbacks: {
             label: function (contexto) {
-              return ' ' + formatoMiles(contexto.parsed.x) + ' habitantes';
+              return formatoMiles(contexto.parsed.x) + ' habitantes';
             }
           }
         }
@@ -76,36 +85,33 @@ document.addEventListener('DOMContentLoaded', function () {
           title: {
             display: true,
             text: 'Pérdida neta de habitantes (2025)',
-            color: '#495057',
+            color: '#e0e0e0',
             font: {
-              family: 'Inter, sans-serif',
+              family: 'Roboto, sans-serif',
               size: 12
             }
           },
           ticks: {
-            color: '#6c757d',
+            color: '#e0e0e0',
             font: {
-              family: 'Inter, sans-serif',
-              size: 12
+              family: 'Roboto, sans-serif',
+              size: 11
             },
             callback: function (valor) {
               return formatoMiles(valor);
             }
           },
           grid: {
-            color: 'rgba(0, 0, 0, 0.06)'
+            color: 'rgba(255, 255, 255, 0.08)'
           }
         },
         y: {
-          title: {
-            display: false
-          },
           ticks: {
-            color: '#343a40',
+            color: '#e0e0e0',
             font: {
-              family: 'Inter, sans-serif',
+              family: 'Roboto, sans-serif',
               size: 13,
-              weight: '600'
+              weight: '500'
             }
           },
           grid: {
