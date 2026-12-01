@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El mapa del éxodo</title>
+
+  <!-- Google Fonts: Poppins (títulos) e Inter (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2K134Q2YWF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-2K134Q2YWF');
+  </script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>El mapa del éxodo</h1>
+      <p class="subtitle">245.264 personas dejaron Cuba en 2025. ¿De dónde salieron?</p>
+      <a href="#dato" class="btn btn-primary">Explorar los datos</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="dato" class="card section-dato">
+      <div class="dato-grid">
+        <div class="dato-chart">
+          <h2>Provincias con mayor pérdida neta por migración</h2>
+          <div class="chart-wrapper">
+            <canvas id="graficoProvincias"></canvas>
+          </div>
+          <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025.</p>
+        </div>
+
+        <aside class="dato-contexto">
+          <h3>El dato</h3>
+          <p>La migración es el principal factor de reducción de la población cubana. La Habana concentra casi un tercio del saldo migratorio externo del país. No todas las provincias pierden igual.</p>
+          <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="pregunta" class="section-pregunta">
+      <h2>La pregunta</h2>
+      <p class="big-question">¿Qué pasa con los territorios que pierden población en edad laboral y reproductiva?</p>
+    </section>
+
+    <section id="explorar" class="card section-explorar">
+      <h2>Los números no lo cuentan todo.</h2>
+      <p class="intro">El dato es solo el principio. Explora las otras dos piezas de este proyecto para entender la historia completa.</p>
+
+      <div class="piezas-grid">
+        <article class="pieza">
+          <p>Detrás de estas cifras hay historias humanas. Mira el reel en Instagram.</p>
+          <a href="#" class="btn btn-secondary">Mira el reel</a>
+        </article>
+
+        <article class="pieza">
+          <p>Lleva el dato contigo. Descarga el afiche para compartir.</p>
+          <a href="#" class="btn btn-secondary">Descarga el afiche</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Fuente: ONEI, Indicadores Demográficos de Cuba y sus Territorios 2025, Centro de Estudios de Población y Desarrollo (CEPDE).</p>
+  </footer>
+
+  <script src="js/grafico.js" defer></script>
+</body>
+</html>
