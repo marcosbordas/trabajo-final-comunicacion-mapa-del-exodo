@@ -18,8 +18,8 @@ document.addEventListener('DOMContentLoaded', function () {
         {
           label: 'Pérdida neta de habitantes (2025)',
           data: [-57433, -21763, -17861, -17486, -14000, -12000],
-          backgroundColor: '#5b8db8',
-          borderColor: '#3f6d94',
+          backgroundColor: '#7b2d3b',
+          borderColor: '#5c1f2b',
           borderWidth: 1,
           borderRadius: 4,
           maxBarThickness: 46
@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', function () {
       plugins: {
         legend: {
           labels: {
-            color: '#2b3440',
+            color: '#3a2f2b',
             font: {
               family: 'Roboto, sans-serif',
               size: 12
@@ -47,7 +47,7 @@ document.addEventListener('DOMContentLoaded', function () {
         title: {
           display: true,
           text: 'Pérdida neta de habitantes por provincia (2025)',
-          color: '#1f3b52',
+          color: '#4a242c',
           font: {
             family: 'Playfair Display, serif',
             size: 17,
@@ -59,9 +59,9 @@ document.addEventListener('DOMContentLoaded', function () {
         },
         tooltip: {
           backgroundColor: 'rgba(255, 255, 255, 0.98)',
-          titleColor: '#1f3b52',
-          bodyColor: '#2b3440',
-          borderColor: '#5b8db8',
+          titleColor: '#4a242c',
+          bodyColor: '#3a2f2b',
+          borderColor: '#7b2d3b',
           borderWidth: 1,
           titleFont: {
             family: 'Roboto, sans-serif',
@@ -85,14 +85,14 @@ document.addEventListener('DOMContentLoaded', function () {
           title: {
             display: true,
             text: 'Pérdida neta de habitantes (2025)',
-            color: '#2b3440',
+            color: '#3a2f2b',
             font: {
               family: 'Roboto, sans-serif',
               size: 12
             }
           },
           ticks: {
-            color: '#475569',
+            color: '#6b554b',
             font: {
               family: 'Roboto, sans-serif',
               size: 11
@@ -102,12 +102,12 @@ document.addEventListener('DOMContentLoaded', function () {
             }
           },
           grid: {
-            color: 'rgba(31, 59, 82, 0.10)'
+            color: 'rgba(74, 36, 44, 0.12)'
           }
         },
         y: {
           ticks: {
-            color: '#2b3440',
+            color: '#3a2f2b',
             font: {
               family: 'Roboto, sans-serif',
               size: 13,

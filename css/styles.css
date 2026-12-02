@@ -5,15 +5,15 @@
 }
 
 :root {
-  --fondo: #f4f7fa;
-  --superficie: #ffffff;
-  --superficie-alta: #eef3f8;
-  --acento: #5b8db8;
-  --acento-oscuro: #3f6d94;
-  --titulo: #1f3b52;
-  --texto: #2b3440;
-  --texto-tenue: #64748b;
-  --borde: #dde5ee;
+  --fondo: #f4ede3;
+  --superficie: #fffaf4;
+  --superficie-alta: #efe4d6;
+  --acento: #7b2d3b;
+  --acento-oscuro: #5c1f2b;
+  --titulo: #4a242c;
+  --texto: #3a2f2b;
+  --texto-tenue: #8a7268;
+  --borde: #e3d6c6;
 }
 
 html {
@@ -39,8 +39,8 @@ h3 {
 .hero {
   position: relative;
   background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(234, 241, 247, 0.98)),
-    radial-gradient(circle at 50% 20%, #ffffff 0%, #e6eef6 70%);
+    linear-gradient(180deg, rgba(255, 250, 244, 0.92), rgba(244, 237, 227, 0.98)),
+    radial-gradient(circle at 50% 20%, #fffaf4 0%, #e9dccb 70%);
   border-bottom: 1px solid var(--borde);
   padding: 7rem 2rem 6rem;
   text-align: center;
@@ -89,7 +89,7 @@ main {
   border-radius: 4px;
   padding: 2.5rem;
   margin-bottom: 2.5rem;
-  box-shadow: 0 10px 30px rgba(31, 59, 82, 0.05);
+  box-shadow: 0 10px 30px rgba(74, 36, 44, 0.06);
 }
 
 .source-small {
@@ -111,7 +111,7 @@ main {
   border-top: 4px solid var(--acento);
   border-radius: 4px;
   padding: 2rem 1.75rem;
-  box-shadow: 0 10px 30px rgba(31, 59, 82, 0.06);
+  box-shadow: 0 10px 30px rgba(74, 36, 44, 0.07);
 }
 
 .stat-label {
