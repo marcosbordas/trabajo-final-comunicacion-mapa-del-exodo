@@ -3,21 +3,21 @@ document.addEventListener('DOMContentLoaded', function () {
 
   canvas.setAttribute(
     'aria-label',
-    'Gráfico de barras horizontales con la tasa de saldo migratorio por cada 1.000 habitantes en cinco provincias de Cuba en 2025'
+    'Gráfico de barras horizontales con la pérdida neta de habitantes por provincia en 2025'
   );
 
   const formatoMiles = function (valor) {
-    return valor.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    return valor.toLocaleString('es-ES');
   };
 
   new Chart(canvas.getContext('2d'), {
     type: 'bar',
     data: {
-      labels: ['La Habana', 'Matanzas', 'Cienfuegos', 'Las Tunas', 'Holguín'],
+      labels: ['La Habana', 'Santiago de Cuba', 'Holguín', 'Matanzas'],
       datasets: [
         {
-          label: 'Tasa de saldo migratorio (por 1.000 hab.)',
-          data: [-33.6, -28.8, -28.0, -20.5, -19.8],
+          label: 'Pérdida neta de habitantes (2025)',
+          data: [-57433, -21763, -17861, -17486],
           backgroundColor: '#8a3547',
           borderColor: '#5c1f2b',
           borderWidth: 1,
@@ -45,6 +45,19 @@ document.addEventListener('DOMContentLoaded', function () {
             }
           }
         },
+        title: {
+          display: true,
+          text: 'Pérdida neta de habitantes (2025)',
+          color: '#5c1f2b',
+          font: {
+            family: 'Playfair Display, serif',
+            size: 17,
+            weight: '700'
+          },
+          padding: {
+            bottom: 20
+          }
+        },
         tooltip: {
           backgroundColor: 'rgba(42, 30, 32, 0.96)',
           titleColor: '#efe3d2',
@@ -63,7 +76,7 @@ document.addEventListener('DOMContentLoaded', function () {
           displayColors: false,
           callbacks: {
             label: function (contexto) {
-              return formatoMiles(contexto.parsed.x) + ' por 1.000 hab.';
+              return formatoMiles(contexto.parsed.x) + ' habitantes';
             }
           }
         }
@@ -72,7 +85,7 @@ document.addEventListener('DOMContentLoaded', function () {
         x: {
           title: {
             display: true,
-            text: 'Tasa de saldo migratorio por 1.000 habitantes',
+            text: 'Personas',
             color: '#4a3a35',
             font: {
               family: 'Roboto, sans-serif',
