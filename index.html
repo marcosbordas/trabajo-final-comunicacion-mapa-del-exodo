@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>El mapa del éxodo</title>
 
-  <!-- Google Fonts: Playfair Display (títulos) y Roboto (textos) -->
+  <!-- Google Fonts: Oswald (títulos) y Outfit (textos) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/styles.css">
 
@@ -25,71 +25,74 @@
   </script>
 </head>
 <body>
-  <header class="hero">
-    <div class="hero-inner">
-      <p class="kicker">Investigación · Demografía cubana</p>
-      <h1>El mapa del éxodo</h1>
-      <p class="subtitle">245.264 personas dejaron Cuba en 2025. El impacto no es igual en todo el país.</p>
-    </div>
-  </header>
-
-  <main>
-    <section id="datos" class="stats" aria-label="Datos clave de 2025">
-      <article class="stat-card">
-        <p class="stat-label">Saldo total</p>
-        <p class="stat-number">-245.264</p>
-      </article>
-      <article class="stat-card">
-        <p class="stat-label">Tasa más negativa</p>
-        <p class="stat-number">La Habana</p>
-        <p class="stat-detail">(-33,6)</p>
-      </article>
-      <article class="stat-card">
-        <p class="stat-label">Tasa nacional</p>
-        <p class="stat-number">-25,6</p>
-        <p class="stat-detail">por 1.000 hab.</p>
-      </article>
-    </section>
-
-    <section id="grafico" class="panel chart-section">
-      <h2>Provincias con mayor pérdida de población por migración (2025)</h2>
-      <div class="chart-wrapper">
-        <canvas id="graficoProvincias"></canvas>
+  <div class="app-container">
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="kicker">Investigación · Demografía cubana</p>
+        <h1>El mapa del éxodo</h1>
+        <p class="subtitle"><span class="subtitle-figure">245.264</span> personas dejaron Cuba en 2025.</p>
+        <p class="subtitle-note">El impacto no es igual en todo el país.</p>
       </div>
-      <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025. Muestra de las provincias con mayor impacto absoluto reportado.</p>
-    </section>
+    </header>
 
-    <section id="contexto" class="panel contexto">
-      <h2>El contexto</h2>
-      <p>Según el informe de la ONEI, las 15 provincias del país cerraron 2025 con más salidas que llegadas. Este gráfico muestra las 4 provincias con las mayores pérdidas absolutas reportadas en el resumen oficial, lideradas por La Habana, que concentra casi un tercio del éxodo.</p>
-    </section>
+    <main>
+      <section id="datos" class="stats reveal" aria-label="Datos clave de 2025">
+        <article class="stat-card">
+          <p class="stat-label">Saldo total</p>
+          <p class="stat-number">-245.264</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">Tasa más negativa</p>
+          <p class="stat-number stat-number--sm">La Habana</p>
+          <p class="stat-detail">(-33,6)</p>
+        </article>
+        <article class="stat-card">
+          <p class="stat-label">Tasa nacional</p>
+          <p class="stat-number">-25,6</p>
+          <p class="stat-detail">por 1.000 hab.</p>
+        </article>
+      </section>
 
-    <section id="pregunta" class="question">
-      <p class="question-text">¿Qué pasa con los territorios que pierden población en edad laboral y reproductiva?</p>
-    </section>
+      <section id="grafico" class="panel chart-section reveal">
+        <h2>Provincias con mayor pérdida de población por migración (2025)</h2>
+        <div class="chart-wrapper">
+          <canvas id="graficoProvincias"></canvas>
+        </div>
+        <p class="source-small">Fuente: ONEI, Indicadores Demográficos 2025. Muestra de las provincias con mayor impacto absoluto reportado.</p>
+      </section>
 
-    <section id="efecto" class="panel domino">
-      <h2>El efecto dominó</h2>
-      <ol class="domino-list">
-        <li>Menos jóvenes</li>
-        <li>Menos nacimientos</li>
-        <li>Más envejecimiento</li>
-        <li>Mayor presión económica</li>
-      </ol>
-    </section>
+      <section id="contexto" class="panel contexto reveal">
+        <h2>El contexto</h2>
+        <p>Según el informe de la ONEI, las 15 provincias del país cerraron 2025 con más salidas que llegadas. Este gráfico muestra las 4 provincias con las mayores pérdidas absolutas reportadas en el resumen oficial, lideradas por La Habana, que concentra casi un tercio del éxodo.</p>
+      </section>
 
-    <section id="transmedia" class="transmedia">
-      <h2>Explora el resto del mundo.</h2>
-      <div class="transmedia-buttons">
-        <a href="#" class="btn btn-primary">Mira el Reel</a>
-        <a href="#" class="btn btn-outline">Descarga el Afiche</a>
-      </div>
-    </section>
-  </main>
+      <section id="pregunta" class="question reveal">
+        <p class="question-text">¿Qué pasa con los territorios que pierden población en edad laboral y reproductiva?</p>
+      </section>
 
-  <footer>
-    <p>Fuente: ONEI, Indicadores Demográficos de Cuba y sus Territorios 2025, Centro de Estudios de Población y Desarrollo (CEPDE).</p>
-  </footer>
+      <section id="efecto" class="panel domino reveal">
+        <h2>El efecto dominó</h2>
+        <ol class="domino-list">
+          <li>Menos jóvenes</li>
+          <li>Menos nacimientos</li>
+          <li>Más envejecimiento</li>
+          <li>Mayor presión económica</li>
+        </ol>
+      </section>
+
+      <section id="transmedia" class="transmedia reveal">
+        <h2>Explora el resto del mundo.</h2>
+        <div class="transmedia-buttons">
+          <a href="#" class="btn btn-primary">Mira el Reel</a>
+          <a href="#" class="btn btn-outline">Descarga el Afiche</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Fuente: ONEI, Indicadores Demográficos de Cuba y sus Territorios 2025, Centro de Estudios de Población y Desarrollo (CEPDE).</p>
+    </footer>
+  </div>
 
   <script src="js/grafico.js" defer></script>
 </body>

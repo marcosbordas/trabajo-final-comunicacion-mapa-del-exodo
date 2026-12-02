@@ -1,14 +1,44 @@
 document.addEventListener('DOMContentLoaded', function () {
+  const formatoMiles = function (valor) {
+    return valor.toLocaleString('es-ES');
+  };
+
+  /* ---------- Aparición suave al hacer scroll ---------- */
+  const secciones = document.querySelectorAll('.reveal');
+
+  if ('IntersectionObserver' in window) {
+    const observador = new IntersectionObserver(
+      function (entradas) {
+        entradas.forEach(function (entrada) {
+          if (entrada.isIntersecting) {
+            entrada.target.classList.add('is-visible');
+            observador.unobserve(entrada.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+
+    secciones.forEach(function (seccion) {
+      observador.observe(seccion);
+    });
+  } else {
+    secciones.forEach(function (seccion) {
+      seccion.classList.add('is-visible');
+    });
+  }
+
+  /* ---------- Gráfico de barras ---------- */
   const canvas = document.getElementById('graficoProvincias');
+
+  if (!canvas) {
+    return;
+  }
 
   canvas.setAttribute(
     'aria-label',
     'Gráfico de barras horizontales con la pérdida neta de habitantes por provincia en 2025'
   );
-
-  const formatoMiles = function (valor) {
-    return valor.toLocaleString('es-ES');
-  };
 
   new Chart(canvas.getContext('2d'), {
     type: 'bar',
@@ -18,10 +48,10 @@ document.addEventListener('DOMContentLoaded', function () {
         {
           label: 'Pérdida neta de habitantes (2025)',
           data: [-57433, -21763, -17861, -17486],
-          backgroundColor: '#8a3547',
-          borderColor: '#5c1f2b',
+          backgroundColor: '#6b1d2f',
+          borderColor: '#8b263e',
           borderWidth: 1,
-          borderRadius: 4,
+          borderRadius: 6,
           maxBarThickness: 46
         }
       ]
@@ -37,9 +67,9 @@ document.addEventListener('DOMContentLoaded', function () {
       plugins: {
         legend: {
           labels: {
-            color: '#4a3a35',
+            color: '#2b1a1e',
             font: {
-              family: 'Roboto, sans-serif',
+              family: 'Outfit, sans-serif',
               size: 12,
               weight: '500'
             }
@@ -48,28 +78,28 @@ document.addEventListener('DOMContentLoaded', function () {
         title: {
           display: true,
           text: 'Pérdida neta de habitantes (2025)',
-          color: '#5c1f2b',
+          color: '#2b1a1e',
           font: {
-            family: 'Playfair Display, serif',
-            size: 17,
-            weight: '700'
+            family: 'Oswald, sans-serif',
+            size: 18,
+            weight: '600'
           },
           padding: {
             bottom: 20
           }
         },
         tooltip: {
-          backgroundColor: 'rgba(42, 30, 32, 0.96)',
-          titleColor: '#efe3d2',
-          bodyColor: '#efe3d2',
-          borderColor: '#8a3547',
+          backgroundColor: 'rgba(107, 29, 47, 0.96)',
+          titleColor: '#f5f1ea',
+          bodyColor: '#f5f1ea',
+          borderColor: '#8b263e',
           borderWidth: 1,
           titleFont: {
-            family: 'Roboto, sans-serif',
+            family: 'Outfit, sans-serif',
             size: 13
           },
           bodyFont: {
-            family: 'Roboto, sans-serif',
+            family: 'Outfit, sans-serif',
             size: 13
           },
           padding: 12,
@@ -86,16 +116,16 @@ document.addEventListener('DOMContentLoaded', function () {
           title: {
             display: true,
             text: 'Personas',
-            color: '#4a3a35',
+            color: '#2b1a1e',
             font: {
-              family: 'Roboto, sans-serif',
+              family: 'Outfit, sans-serif',
               size: 12
             }
           },
           ticks: {
-            color: '#5b4842',
+            color: '#2b1a1e',
             font: {
-              family: 'Roboto, sans-serif',
+              family: 'Outfit, sans-serif',
               size: 11
             },
             callback: function (valor) {
@@ -103,14 +133,14 @@ document.addEventListener('DOMContentLoaded', function () {
             }
           },
           grid: {
-            color: 'rgba(92, 31, 43, 0.14)'
+            color: 'rgba(107, 29, 47, 0.12)'
           }
         },
         y: {
           ticks: {
-            color: '#4a3a35',
+            color: '#2b1a1e',
             font: {
-              family: 'Roboto, sans-serif',
+              family: 'Outfit, sans-serif',
               size: 13,
               weight: '600'
             }
