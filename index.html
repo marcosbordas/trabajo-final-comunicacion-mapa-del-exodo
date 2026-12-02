@@ -34,34 +34,34 @@
   </header>
 
   <main>
-    <section id="datos" class="stats">
+    <section id="datos" class="stats" aria-label="Datos clave de 2025">
       <article class="stat-card">
         <p class="stat-label">Saldo total</p>
         <p class="stat-number">-245.264</p>
       </article>
       <article class="stat-card">
-        <p class="stat-label">Mayor pérdida</p>
+        <p class="stat-label">Tasa más negativa</p>
         <p class="stat-number">La Habana</p>
-        <p class="stat-detail">(-57.433)</p>
+        <p class="stat-detail">(-33,6)</p>
       </article>
       <article class="stat-card">
         <p class="stat-label">Tasa nacional</p>
         <p class="stat-number">-25,6</p>
-        <p class="stat-detail">por cada 1.000 hab.</p>
+        <p class="stat-detail">por 1.000 hab.</p>
       </article>
     </section>
 
     <section id="grafico" class="panel chart-section">
-      <div class="chart-layout">
-        <div class="chart-box">
-          <canvas id="graficoProvincias"></canvas>
-        </div>
-        <div class="chart-context">
-          <h2>La geografía de la pérdida</h2>
-          <p>El éxodo no es un fenómeno homogéneo. Las provincias occidentales y orientales concentran la mayor fuga de talento y fuerza laboral, dejando un vacío demográfico.</p>
-          <p class="source-small">Fuente: ONEI, Indicadores Demográficos de Cuba 2025.</p>
-        </div>
+      <h2>Tasa de saldo migratorio por cada 1.000 habitantes (2025)</h2>
+      <div class="chart-wrapper">
+        <canvas id="graficoProvincias"></canvas>
       </div>
+      <p class="source-small">Un valor más negativo indica mayor pérdida proporcional de población. Fuente: ONEI 2025.</p>
+    </section>
+
+    <section id="contexto" class="panel contexto">
+      <h2>El contexto</h2>
+      <p>La migración es el principal factor de reducción de la población cubana. La Habana, Matanzas y Cienfuegos son los territorios que, proporcionalmente, más están perdiendo habitantes.</p>
     </section>
 
     <section id="pregunta" class="question">
@@ -71,33 +71,15 @@
     <section id="efecto" class="panel domino">
       <h2>El efecto dominó</h2>
       <ol class="domino-list">
-        <li>
-          <span class="step">01</span>
-          <div>
-            <h3>Menos jóvenes</h3>
-            <p>La emigración se lleva sobre todo a la población en edad laboral y reproductiva.</p>
-          </div>
-        </li>
-        <li>
-          <span class="step">02</span>
-          <div>
-            <h3>Menos nacimientos</h3>
-            <p>Con menos personas en edad de tener hijos, la natalidad cae todavía más.</p>
-          </div>
-        </li>
-        <li>
-          <span class="step">03</span>
-          <div>
-            <h3>Más envejecimiento</h3>
-            <p>Una población más vieja y con menos fuerza de trabajo sostiene cada vez a más dependientes.</p>
-          </div>
-        </li>
+        <li>Menos jóvenes</li>
+        <li>Menos nacimientos</li>
+        <li>Más envejecimiento</li>
+        <li>Mayor presión económica</li>
       </ol>
     </section>
 
     <section id="transmedia" class="transmedia">
-      <h2>Explora el resto del mundo</h2>
-      <p>El dato es solo el principio. Estas son las otras piezas del proyecto.</p>
+      <h2>Explora el resto del mundo.</h2>
       <div class="transmedia-buttons">
         <a href="#" class="btn btn-primary">Mira el Reel</a>
         <a href="#" class="btn btn-outline">Descarga el Afiche</a>
