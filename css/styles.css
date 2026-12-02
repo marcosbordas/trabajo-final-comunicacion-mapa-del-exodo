@@ -130,13 +130,6 @@ main {
   border-left: 8px solid var(--vino);
 }
 
-.mensaje h2 {
-  font-size: 2rem;
-  text-transform: uppercase;
-  color: var(--vino);
-  margin-bottom: 1rem;
-}
-
 .mensaje p {
   font-size: 1.08rem;
   color: #4a3a3e;
