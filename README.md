@@ -17,11 +17,11 @@ Publicado con GitHub Pages en:
 https://marcosbordas.github.io/trabajo-final-comunicacion-mapa-del-exodo/
 
 
-##Reel de Instagram 
+## Reel de Instagram 
 
 Donde se trata el tema desde otro punto de vista y donde se humaniza el mismo, atrayendo a personas que pasan por la misma situación que se plantea o pasaron, acercándolas al producto. 
+Link: https://www.instagram.com/reel/Dgdy8wVoJpx/?knvt=MThsbHJ5YWp4eThvYg==
 
-
-##Afiche 
+## Afiche 
 
 El cual invita a personas en físico a acercarse e interesarse directamente, mediante imagen y texto, al producto e interesarse en investigar más entrando a la fuente oficial. 
