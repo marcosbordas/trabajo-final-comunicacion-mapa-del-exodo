@@ -88,10 +88,15 @@
         <h2>Explora el resto del mundo.</h2>
         <div class="transmedia-buttons">
           <a href="https://www.instagram.com/reel/Dgdy8wVoJpx/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Mira el Reel</a>
-          <a href="#" class="btn btn-outline">Descarga el Afiche</a>
+          <a href="img/afiche-mapa-del-exodo.jpg" class="btn btn-outline" data-lightbox aria-label="Ver el afiche del especial">Ver el Afiche</a>
         </div>
       </section>
     </main>
+
+    <div class="lightbox" id="lightboxAfiche" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Afiche del especial">
+      <button class="lightbox-close" type="button" aria-label="Cerrar afiche">&times;</button>
+      <img src="img/afiche-mapa-del-exodo.jpg" alt="Afiche del especial sobre el mapa del éxodo cubano" class="lightbox-img">
+    </div>
 
     <footer>
       <p>Fuente: ONEI, Indicadores Demográficos de Cuba y sus Territorios 2025, Centro de Estudios de Población y Desarrollo (CEPDE).</p>
@@ -99,5 +104,6 @@
   </div>
 
   <script src="js/grafico.js" defer></script>
+  <script src="js/afiche.js" defer></script>
 </body>
 </html>
